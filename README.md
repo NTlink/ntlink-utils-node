@@ -1,6 +1,7 @@
-# ntlink-utils
+# Ntlink-Utils
 
 TS module for CFDI operations
+
 
 <div id="top"></div>
 
@@ -8,7 +9,8 @@ TS module for CFDI operations
 <br />
 <div align="center">
   <a href="https://ntlink.com.mx">
-    <img src="logo.png" alt="Logo" width="80" height="80">
+    <img src="https://www.readmecodegen.com/api/social-icon?name=typescript&size=96" alt="typescript" />
+   <img src="https://www.readmecodegen.com/api/social-icon?name=upload&size=96" alt="upload" />
   </a>
 
 <h3 align="center">NT LINK UTILS NODE</h3>
@@ -21,9 +23,7 @@ TS module for CFDI operations
 
 Just clone this repository and then run
 
-```$ npm i ntlink-utils-node```
-
-on the root folde
+```npm i ntlink-utils-node```
 
 <!-- ROADMAP -->
 
@@ -35,6 +35,14 @@ on the root folde
 
 ## Contact
 
-Carlos Vera - [Github](https://github.com/TortaDosPorUno) - olverk93@gmail.com
+<div align="center">
+  <a href="https://github.com/TortaDosPorUno">
+  <img src="https://www.readmecodegen.com/api/social-icon?name=envelope&size=96" alt="envelope" />
+  </a>
 
-<p align="right">(<a href="#top">back to top</a>)</p>
+<h3 align="center">Carlos Vera - [Github](https://github.com/TortaDosPorUno) -  olverk93@gmail.com</h3>
+
+</div>
+
+
+<p align="right">(<a href="#top">:P</a>)</p>
