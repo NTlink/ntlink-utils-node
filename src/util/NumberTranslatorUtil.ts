@@ -1,4 +1,4 @@
-import { NtlinkUtilException } from '../NtlinkUtilException';
+
 import Decimal from 'decimal.js';
 
 export class NumberTranslatorUtil {
@@ -172,9 +172,9 @@ export class NumberTranslatorUtil {
      */
     public static getStringNumber(number_val: number | any, currency: string): string {
         let exchange: string;
-        if (number_val == null) throw new NtlinkUtilException('Number is mandatory');
+        if (number_val == null) throw new Error('Number is mandatory');
         if (!currency || currency.trim() === '')
-            throw new NtlinkUtilException('currency is mandatory');
+            throw new Error('currency is mandatory');
 
         if (currency === 'MXN') {
             exchange = 'Pesos ';

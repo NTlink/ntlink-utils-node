@@ -7,13 +7,27 @@ TS module for CFDI operations
 
 <!-- PROJECT LOGO -->
 <br />
+<br />
 <div align="center">
   <a href="https://ntlink.com.mx">
-    <img src="https://www.readmecodegen.com/api/social-icon?name=typescript&size=96" alt="typescript" />
-   <img src="https://www.readmecodegen.com/api/social-icon?name=upload&size=96" alt="upload" />
+    <img src="logo.png" alt="Logo" width="80" height="80">
   </a>
 
 <h3 align="center">NT LINK UTILS NODE</h3>
+
+  <p align="center">
+    Generic Node.js module for operations
+    <br />
+    <br />
+    <br />
+    <a href="https://ntlink.com.mx">Documentation</a>
+    ·
+    <a href="https://github.com/NTlink/ntlink-utils/issues">Report Bug</a>
+    ·
+    <a href="https://github.com/NTlink/ntlink-utils/issues">Add feature</a>
+  </p>
+</div>
+
 
 </div>
 
@@ -21,7 +35,7 @@ TS module for CFDI operations
 
 ## Getting Started
 
-Just clone this repository and then run
+Just clone this repository, use npm install and then run
 
 ```npm i ntlink-utils-node```
 
@@ -36,11 +50,8 @@ Just clone this repository and then run
 ## Contact
 
 <div align="center">
-  <a href="https://github.com/TortaDosPorUno">
-  <img src="https://www.readmecodegen.com/api/social-icon?name=envelope&size=96" alt="envelope" />
-  </a>
 
-<h3 align="center">Carlos Vera - [Github](https://github.com/TortaDosPorUno) -  olverk93@gmail.com</h3>
+<h3 align="center">Edgar Ramos - soporte@ntlink.com.mx</h3>
 
 </div>
 
