@@ -1,7 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.NumberTranslatorUtil = void 0;
-const NtlinkUtilException_1 = require("../NtlinkUtilException");
 const decimal_js_1 = require("decimal.js");
 class NumberTranslatorUtil {
     static cantidadConLetra(s) {
@@ -170,9 +169,9 @@ class NumberTranslatorUtil {
     static getStringNumber(number_val, currency) {
         let exchange;
         if (number_val == null)
-            throw new NtlinkUtilException_1.NtlinkUtilException('Number is mandatory');
+            throw new Error('Number is mandatory');
         if (!currency || currency.trim() === '')
-            throw new NtlinkUtilException_1.NtlinkUtilException('currency is mandatory');
+            throw new Error('currency is mandatory');
         if (currency === 'MXN') {
             exchange = 'Pesos ';
         }
