@@ -44,6 +44,7 @@ Just clone this repository, use npm install and then run
 ## Roadmap
 
 - [x] 1.0.0 Models definition from xsd official sat
+- [x] 1.0.3 remove dependencies
 
 <!-- CONTACT -->
 
