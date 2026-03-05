@@ -1,1 +1,0 @@
-{"version":3,"file":"XMLParserException.js","sourceRoot":"","sources":["../../src/error/XMLParserException.ts"],"names":[],"mappings":";;;AAAA,MAAa,kBAAmB,SAAQ,KAAK;IACzC,YAAY,OAAe,EAAS,KAAW;QAC3C,KAAK,CAAC,OAAO,CAAC,CAAC;QADiB,UAAK,GAAL,KAAK,CAAM;QAE3C,IAAI,CAAC,IAAI,GAAG,oBAAoB,CAAC;IACrC,CAAC;CACJ;AALD,gDAKC"}

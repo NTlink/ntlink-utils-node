@@ -1,1 +1,0 @@
-{"version":3,"file":"StampException.js","sourceRoot":"","sources":["../../src/error/StampException.ts"],"names":[],"mappings":";;;AAAA,MAAa,cAAe,SAAQ,KAAK;IACrC,YAAY,OAAe,EAAS,KAAW;QAC3C,KAAK,CAAC,OAAO,CAAC,CAAC;QADiB,UAAK,GAAL,KAAK,CAAM;QAE3C,IAAI,CAAC,IAAI,GAAG,gBAAgB,CAAC;IACjC,CAAC;CACJ;AALD,wCAKC"}
